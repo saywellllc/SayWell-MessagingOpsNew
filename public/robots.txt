@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+
+# SayWell - Private admin platform
+# No public indexing allowed
